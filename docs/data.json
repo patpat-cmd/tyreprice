@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "sizes": [
   {
    "id": "sport",
@@ -133,6 +133,10 @@
        [
         "2026-12-10",
         249.0
+       ],
+       [
+        "2026-12-11",
+        249.0
        ]
       ]
      },
@@ -146,7 +150,7 @@
        "description": "CONTINENTAL CONTISPORTCONTACT 7 XL 225/40R18 92Y"
       }
      ],
-     "latest_date": "2026-12-10",
+     "latest_date": "2026-12-11",
      "all_time_low": 249.0,
      "target_price": null,
      "sale_alerts": true
@@ -278,6 +282,10 @@
        ],
        [
         "2026-12-10",
+        249.0
+       ],
+       [
+        "2026-12-11",
         249.0
        ]
       ],
@@ -471,6 +479,10 @@
        [
         "2026-12-10",
         268.0
+       ],
+       [
+        "2026-12-11",
+        268.0
        ]
       ],
       "Bob Jane": [
@@ -597,6 +609,10 @@
        [
         "2026-12-10",
         351.0
+       ],
+       [
+        "2026-12-11",
+        351.0
        ]
       ],
       "AC Tyres": [
@@ -683,6 +699,10 @@
        [
         "2026-12-10",
         214.0
+       ],
+       [
+        "2026-12-11",
+        214.0
        ]
       ]
      },
@@ -720,7 +740,7 @@
        "description": "Pirelli P Zero (PZ5) 225/40R18 92Y"
       }
      ],
-     "latest_date": "2026-12-10",
+     "latest_date": "2026-12-11",
      "all_time_low": 186.2,
      "target_price": null,
      "sale_alerts": true
@@ -853,6 +873,10 @@
        [
         "2026-12-10",
         379.0
+       ],
+       [
+        "2026-12-11",
+        379.0
        ]
       ],
       "Tempe Tyres": [
@@ -979,6 +1003,10 @@
        [
         "2026-12-10",
         377.0
+       ],
+       [
+        "2026-12-11",
+        377.0
        ]
       ],
       "AC Tyres": [
@@ -1065,6 +1093,10 @@
        [
         "2026-12-10",
         229.0
+       ],
+       [
+        "2026-12-11",
+        229.0
        ]
       ],
       "Tyroola": [
@@ -1147,6 +1179,10 @@
        [
         "2026-12-10",
         295.0
+       ],
+       [
+        "2026-12-11",
+        295.0
        ]
       ]
      },
@@ -1184,7 +1220,7 @@
        "description": "Bridgestone POTENZA SPORT EVO 225/40R18 92Y XL EV Electric Vehicle Extra Load"
       }
      ],
-     "latest_date": "2026-12-10",
+     "latest_date": "2026-12-11",
      "all_time_low": 229.0,
      "target_price": null,
      "sale_alerts": true
@@ -1443,6 +1479,10 @@
        [
         "2026-12-10",
         359.99
+       ],
+       [
+        "2026-12-11",
+        359.99
        ]
       ],
       "Tyroola": [
@@ -1568,6 +1608,10 @@
        ],
        [
         "2026-12-10",
+        343.0
+       ],
+       [
+        "2026-12-11",
         343.0
        ]
       ],
@@ -1761,6 +1805,10 @@
        [
         "2026-12-10",
         399.0
+       ],
+       [
+        "2026-12-11",
+        399.0
        ]
       ],
       "AC Tyres": [
@@ -1852,28 +1900,12 @@
      },
      "latest": [
       {
-       "retailer": "AC Tyres",
-       "price": 315.0,
-       "normal_price": 315.0,
-       "deal": null,
-       "url": "https://actyres.com.au/product/225-40R18-92Y-PILOT-SPORT-4S/?id=09a474691462ca77531f9c976e392f6f",
-       "description": "Michelin 225/40R18 92Y PILOT SPORT 4S \u00b7 fitting extra"
-      },
-      {
        "retailer": "Tyroola",
        "price": 343.0,
        "normal_price": 343.0,
        "deal": "$150 GIFT CARD on 4 tyres",
        "url": "https://www.tyroola.com.au/michelin-pilot-sport-4-s-xl-22540r18-92y-ty62d50c5336.html",
        "description": "MICHELIN PILOT SPORT 4 S XL 225/40R18 92Y"
-      },
-      {
-       "retailer": "Tempe Tyres",
-       "price": 350.0,
-       "normal_price": 350.0,
-       "deal": null,
-       "url": "https://www.tempetyres.com.au/tyreproducts?michelin-2254018-92y-pilot-sport-4s-576191",
-       "description": "Michelin 225/40R18 92Y Pilot Sport 4S"
       },
       {
        "retailer": "Costco",
@@ -1892,7 +1924,7 @@
        "description": "Michelin PILOT SPORT 4 S 225/40R18 92Y"
       }
      ],
-     "latest_date": "2026-12-10",
+     "latest_date": "2026-12-11",
      "all_time_low": 315.0,
      "target_price": null,
      "sale_alerts": true
@@ -1980,6 +2012,10 @@
        ],
        [
         "2026-12-10",
+        383.0
+       ],
+       [
+        "2026-12-11",
         383.0
        ]
       ],
@@ -2153,6 +2189,10 @@
        [
         "2026-12-10",
         443.0
+       ],
+       [
+        "2026-12-11",
+        443.0
        ]
       ]
      },
@@ -2174,7 +2214,7 @@
        "description": "Yokohama ADVAN Neova AD09 225/40R18 92W"
       }
      ],
-     "latest_date": "2026-12-10",
+     "latest_date": "2026-12-11",
      "all_time_low": 268.1,
      "target_price": null,
      "sale_alerts": true
@@ -2249,6 +2289,10 @@
        [
         "2026-12-10",
         379.0
+       ],
+       [
+        "2026-12-11",
+        379.0
        ]
       ]
      },
@@ -2262,7 +2306,7 @@
        "description": "Hankook iON evo AS 235/45R18 98W XL EV Electric Vehicle Extra Load"
       }
      ],
-     "latest_date": "2026-12-10",
+     "latest_date": "2026-12-11",
      "all_time_low": 379.0,
      "target_price": null,
      "sale_alerts": true
@@ -2355,6 +2399,10 @@
        [
         "2026-12-10",
         303.0
+       ],
+       [
+        "2026-12-11",
+        303.0
        ]
       ],
       "Tyroola": [
@@ -2440,6 +2488,10 @@
        ],
        [
         "2026-12-10",
+        325.0
+       ],
+       [
+        "2026-12-11",
         325.0
        ]
       ],
@@ -2527,6 +2579,10 @@
        [
         "2026-12-10",
         338.0
+       ],
+       [
+        "2026-12-11",
+        338.0
        ]
       ],
       "Bob Jane": [
@@ -2613,6 +2669,16 @@
        [
         "2026-12-10",
         338.0
+       ],
+       [
+        "2026-12-11",
+        338.0
+       ]
+      ],
+      "Costco": [
+       [
+        "2026-12-11",
+        319.99
        ]
       ]
      },
@@ -2624,6 +2690,14 @@
        "deal": null,
        "url": "https://actyres.com.au/product/235-45R18-98W-PRIMACY-5-ENERGY-DT/?id=3ca120826d414a12a920260811120615",
        "description": "Michelin 235/45R18 98W PRIMACY 5 ENERGY DT \u00b7 fitting extra"
+      },
+      {
+       "retailer": "Costco",
+       "price": 319.99,
+       "normal_price": 319.99,
+       "deal": "$250 Shop Card on 4 (until 31 Dec)",
+       "url": "https://www.costco.com.au/Tyres-Automotive/Tyres/Michelin-23545R18-XL-98W-PRIMACY-5-energy/tire/p/531832",
+       "description": "Michelin 235/45R18 XL 98W PRIMACY 5 energy"
       },
       {
        "retailer": "Tyroola",
@@ -2650,7 +2724,7 @@
        "description": "Michelin PRIMACY 5 ENERGY 235/45R18 98W EV Electric Vehicle"
       }
      ],
-     "latest_date": "2026-12-10",
+     "latest_date": "2026-12-11",
      "all_time_low": 303.0,
      "target_price": null,
      "sale_alerts": true
@@ -2779,6 +2853,10 @@
        [
         "2026-12-10",
         357.0
+       ],
+       [
+        "2026-12-11",
+        357.0
        ]
       ],
       "AC Tyres": [
@@ -2865,6 +2943,10 @@
        [
         "2026-12-10",
         353.0
+       ],
+       [
+        "2026-12-11",
+        353.0
        ]
       ],
       "Bob Jane": [
@@ -2950,6 +3032,10 @@
        ],
        [
         "2026-12-10",
+        416.0
+       ],
+       [
+        "2026-12-11",
         416.0
        ]
       ],
@@ -3054,7 +3140,7 @@
        "description": "Bridgestone Turanza T005 EV 235/45R18 98Y"
       }
      ],
-     "latest_date": "2026-12-10",
+     "latest_date": "2026-12-11",
      "all_time_low": 310.0,
      "target_price": null,
      "sale_alerts": true
@@ -3147,6 +3233,10 @@
        [
         "2026-12-10",
         316.0
+       ],
+       [
+        "2026-12-11",
+        316.0
        ]
       ],
       "AC Tyres": [
@@ -3233,6 +3323,10 @@
        [
         "2026-12-10",
         266.0
+       ],
+       [
+        "2026-12-11",
+        266.0
        ]
       ],
       "Tempe Tyres": [
@@ -3318,6 +3412,10 @@
        ],
        [
         "2026-12-10",
+        311.0
+       ],
+       [
+        "2026-12-11",
         311.0
        ]
       ],
@@ -3435,6 +3533,10 @@
        [
         "2026-12-10",
         412.0
+       ],
+       [
+        "2026-12-11",
+        412.0
        ]
       ]
      },
@@ -3472,7 +3574,7 @@
        "description": "Pirelli Cinturato P7\u2122 (P7C2) 235/45R18 98W XL ECO Eco Friendly Extra Load"
       }
      ],
-     "latest_date": "2026-12-10",
+     "latest_date": "2026-12-11",
      "all_time_low": 219.1,
      "target_price": null,
      "sale_alerts": true
@@ -3565,6 +3667,10 @@
        [
         "2026-12-10",
         165.0
+       ],
+       [
+        "2026-12-11",
+        165.0
        ]
       ],
       "Tempe Tyres": [
@@ -3650,6 +3756,10 @@
        ],
        [
         "2026-12-10",
+        195.0
+       ],
+       [
+        "2026-12-11",
         195.0
        ]
       ],
@@ -3737,6 +3847,10 @@
        [
         "2026-12-10",
         276.0
+       ],
+       [
+        "2026-12-11",
+        276.0
        ]
       ],
       "Bob Jane": [
@@ -3823,6 +3937,10 @@
        [
         "2026-12-10",
         323.0
+       ],
+       [
+        "2026-12-11",
+        323.0
        ]
       ],
       "MSWT": [
@@ -3874,7 +3992,7 @@
        "description": "Yokohama BluEarth-GT AE51 235/45R18 94W"
       }
      ],
-     "latest_date": "2026-12-10",
+     "latest_date": "2026-12-11",
      "all_time_low": 165.0,
      "target_price": null,
      "sale_alerts": true
@@ -3885,11 +4003,11 @@
  "health": {
   "Tyroola": {
    "ok": true,
-   "last_ok": "2026-12-10"
+   "last_ok": "2026-12-11"
   },
   "Tempe Tyres": {
    "ok": true,
-   "last_ok": "2026-12-10"
+   "last_ok": "2026-12-11"
   },
   "MSWT": {
    "ok": false,
@@ -3897,15 +4015,15 @@
   },
   "Costco": {
    "ok": true,
-   "last_ok": "2026-12-10"
+   "last_ok": "2026-12-11"
   },
   "Bob Jane": {
    "ok": true,
-   "last_ok": "2026-12-10"
+   "last_ok": "2026-12-11"
   },
   "AC Tyres": {
    "ok": true,
-   "last_ok": "2026-12-10"
+   "last_ok": "2026-12-11"
   }
  }
 }
