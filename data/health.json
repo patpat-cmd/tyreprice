@@ -1,34 +1,34 @@
 {
  "Tyroola": {
-  "last_ok": "2026-12-31",
+  "last_ok": "2027-01-01",
   "fails": 0,
   "last_error": null,
   "last_fail": "2026-12-30"
  },
  "Tempe Tyres": {
-  "last_ok": "2026-12-31",
+  "last_ok": "2027-01-01",
   "fails": 0,
   "last_error": null
  },
  "MSWT": {
   "last_ok": "2026-11-26",
-  "fails": 33,
+  "fails": 34,
   "last_error": "235/45R18 EV: RuntimeError('no tyres found - page layout may have changed')",
-  "last_fail": "2026-12-31",
+  "last_fail": "2027-01-01",
   "last_warned": "2026-12-27"
  },
  "Costco": {
-  "last_ok": "2026-12-31",
+  "last_ok": "2027-01-01",
   "fails": 0,
   "last_error": null
  },
  "Bob Jane": {
-  "last_ok": "2026-12-31",
+  "last_ok": "2027-01-01",
   "fails": 0,
   "last_error": null
  },
  "AC Tyres": {
-  "last_ok": "2026-12-31",
+  "last_ok": "2027-01-01",
   "fails": 0,
   "last_error": null
  }
